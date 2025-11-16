@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/aem-helloworld" mode="merge"/>
+    <filter root="/content/aem-helloworld" mode="merge"/>
+    <filter root="/content/dam/aem-helloworld" mode="merge">
+        <exclude pattern="/content/dam/aem-helloworld(/.*)?"/>
+        <include pattern="/content/dam/aem-helloworld/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/aem-helloworld/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/aem-helloworld" mode="merge"/>
+</workspaceFilter>
